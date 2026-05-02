@@ -1,0 +1,33 @@
+# focus-blocker: dominios bloqueados durante ventanas de deep work.
+# Una linea por dominio. Lineas con # ignoradas.
+# Cambios aqui aplican en el siguiente tick (1 min).
+
+# YouTube
+youtube.com
+www.youtube.com
+m.youtube.com
+youtu.be
+youtube-nocookie.com
+
+# X / Twitter
+x.com
+www.x.com
+twitter.com
+www.twitter.com
+t.co
+
+# Instagram
+instagram.com
+www.instagram.com
+m.instagram.com
+
+# LinkedIn
+linkedin.com
+www.linkedin.com
+m.linkedin.com
+
+# Facebook
+facebook.com
+www.facebook.com
+m.facebook.com
+fb.com
